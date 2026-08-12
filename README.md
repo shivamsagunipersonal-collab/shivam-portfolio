@@ -21,3 +21,11 @@ A responsive, premium dark portfolio for Shivam Kumar with:
 
 ## Before final public launch
 Add the exact details for any additional hackathons/projects/achievements once confirmed. This version intentionally avoids inventing them.
+
+
+## Chhath Puja corner
+The portfolio now has a clickable **Chhath Puja** corner. Clicking it opens `chhath.html`, a separate Chhath Geet experience using the uploaded YouTube playlist ID `PLHzm5aCTQ0H0`.
+
+
+## Chhath playlist
+The Chhath page includes an embedded YouTube playlist using the playlist ID supplied by Shivam. Songs remain hosted by YouTube; no MP3 downloads are required.
